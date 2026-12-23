@@ -1,5 +1,5 @@
 const express = require('express');
-const { protect } = require('../middleware/auth');
+const { protect, admin } = require('../middleware/auth');
 const { 
   updateProfile, 
   getUserProfile,
@@ -36,12 +36,12 @@ router.route('/phones/:phoneId')
   .delete(protect, deletePhone);
 
 router.route('/')
-  .get(protect, getAllUsers);
+  .get(protect, admin, getAllUsers);
 
 router.route('/:id/role')
-  .put(protect, updateUserRole);
+  .put(protect, admin, updateUserRole);
 
 router.route('/:id')
-  .delete(protect, deleteUser);
+  .delete(protect, admin, deleteUser);
 
 module.exports = router;

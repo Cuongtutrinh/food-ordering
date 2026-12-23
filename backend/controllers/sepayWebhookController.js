@@ -55,8 +55,7 @@ exports.handleWebhook = async (req, res) => {
       
       return res.status(200).json({ 
         success: false, 
-        message: 'No matching transaction',
-        debug: { orderCode, amount: transferAmount, recent }
+        message: 'No matching transaction'
       });
     }
 

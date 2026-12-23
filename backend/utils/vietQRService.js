@@ -3,8 +3,8 @@ const crypto = require('crypto');
 
 const VIETQR_API_URL = 'https://api.vietqr.io/v2/generate';
 const BANK_ID = process.env.VIETQR_BANK_ID || '970422'; // MB Bank
-const ACCOUNT_NO = process.env.VIETQR_ACCOUNT_NO || 'REMOVED';
-const ACCOUNT_NAME = process.env.VIETQR_ACCOUNT_NAME || 'TRINH TU CUONG';
+const ACCOUNT_NO = process.env.VIETQR_ACCOUNT_NO;
+const ACCOUNT_NAME = process.env.VIETQR_ACCOUNT_NAME;
 const TEMPLATE = process.env.VIETQR_TEMPLATE || 'compact2';
 
 // Generate QR code for an intent (not yet paid)

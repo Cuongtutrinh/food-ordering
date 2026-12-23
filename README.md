@@ -456,7 +456,7 @@ JWT_SECRET=change-this-secret
 CLIENT_URL=http://localhost:3000
 ```
 
-> `config/db.js` sử dụng biến `MONGODB_URI`. Vì vậy, nên khai báo `MONGODB_URI` trong file `.env`, dù file mẫu hiện tại có thể đang dùng tên `DB_URL`.
+> Danh sách đầy đủ các biến nằm trong `backend/.env.example`.
 
 Các biến tích hợp tùy chọn có thể cần bổ sung tùy theo code trong repository:
 
@@ -468,7 +468,7 @@ FACEBOOK_APP_SECRET=
 GEMINI_API_KEY=
 ```
 
-Nếu dùng email, VietQR hoặc SePay, hãy kiểm tra các file trong `backend/utils`, `backend/config` và các route tương ứng để bổ sung đúng biến môi trường.
+Để dùng SePay, đặt `SEPAY_API_TOKEN` và `SEPAY_WEBHOOK_KEY`; webhook từ chối mọi request không có header `Authorization: Apikey <SEPAY_WEBHOOK_KEY>`.
 
 ### Cấu hình frontend
 
